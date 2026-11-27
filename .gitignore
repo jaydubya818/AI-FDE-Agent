@@ -29,3 +29,8 @@ generated/
 *.auto.tfvars
 *.tfplan
 .vercel
+
+# Added by daily-repo-improvement
+npm-debug.log*
+*.pyc
+venv/
